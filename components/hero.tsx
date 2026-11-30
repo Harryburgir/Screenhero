@@ -195,7 +195,6 @@ export function Hero() {
                 width={700}
                 height={560}
                 className="relative z-10 h-auto w-full max-w-sm select-none md:max-w-md lg:max-w-full"
-                style={{ mixBlendMode: "screen" }}
                 priority
               />
             </div>
