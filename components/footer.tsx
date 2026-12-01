@@ -58,7 +58,7 @@ export function Footer() {
             <div className="lg:col-span-2">
               <Link href="/" className="group mb-6 inline-flex items-center transition-all hover:drop-shadow-[0_0_16px_rgba(0,153,255,0.55)]">
                 <Image
-                  src="/electro-best-partner-logo.png"
+                  src="/electro-best-partner-logo-new.png"
                   alt="Electro Best Partner"
                   width={1643}
                   height={944}
