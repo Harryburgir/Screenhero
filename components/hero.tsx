@@ -44,7 +44,7 @@ export function Hero() {
       {/* Background brand watermark */}
       <div className="pointer-events-none absolute inset-0 flex items-center justify-center overflow-hidden" aria-hidden="true">
         <Image
-          src="/electro-best-partner-logo.png"
+          src="/electro-best-partner-logo-new.png"
           alt=""
           width={1643}
           height={944}
@@ -190,12 +190,11 @@ export function Hero() {
 
             <div className="transition-transform duration-300 hover:scale-105">
               <Image
-                src="/electro-best-partner-logo.png"
+                src="/electro-best-partner-logo-new.png"
                 alt="Logo Electro Best Partner"
                 width={700}
                 height={560}
                 className="relative z-10 h-auto w-full max-w-sm select-none md:max-w-md lg:max-w-full"
-                style={{ mixBlendMode: "screen" }}
                 priority
               />
             </div>

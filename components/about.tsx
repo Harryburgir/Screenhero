@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { motion } from "framer-motion";
 import { CheckCircle2, Heart, Award, Cpu } from "lucide-react";
 
@@ -81,6 +82,14 @@ export function About() {
                 O nas
               </span>
             </div>
+
+            <Image
+              src="/electro-best-partner-logo-new.png"
+              alt="Logo Electro Best Partner"
+              width={1647}
+              height={955}
+              className="mb-6 h-auto w-56 sm:w-64"
+            />
 
             <h2 className="mb-6 font-[family-name:var(--font-display)] text-4xl font-bold tracking-tight text-foreground md:text-5xl">
               EKSPERCI W <span className="text-secondary animate-glowCyan">NAPRAWIE</span> EKRANÓW

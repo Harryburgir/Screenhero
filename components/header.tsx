@@ -23,7 +23,7 @@ export function Header() {
         <Link href="/" className="group relative flex items-center">
           <div className="absolute inset-0 rounded-lg bg-primary/10 blur-xl opacity-0 transition-opacity group-hover:opacity-100" />
           <Image
-            src="/electro-best-partner-logo.png"
+            src="/electro-best-partner-logo-new.png"
             alt="Electro Best Partner"
             width={1643}
             height={944}
